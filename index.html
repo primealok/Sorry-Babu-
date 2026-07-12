@@ -1,0 +1,188 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sorry Sonakshi ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffb199);
+overflow:hidden;
+}
+
+.card{
+width:90%;
+max-width:700px;
+padding:45px;
+border-radius:25px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(15px);
+box-shadow:0 20px 40px rgba(0,0,0,.25);
+text-align:center;
+color:white;
+animation:fade 1.5s ease;
+}
+
+h1{
+font-size:3rem;
+margin-bottom:10px;
+}
+
+h2{
+font-size:1.4rem;
+font-weight:400;
+margin-bottom:25px;
+}
+
+p{
+font-size:1.1rem;
+line-height:1.8;
+margin-bottom:18px;
+}
+
+.highlight{
+color:#fff7a3;
+font-weight:700;
+}
+
+button{
+margin-top:20px;
+padding:14px 35px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4d6d;
+font-size:18px;
+font-weight:700;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#extra{
+display:none;
+margin-top:25px;
+font-size:1.1rem;
+animation:fade 1s;
+}
+
+.heart{
+position:absolute;
+color:rgba(255,255,255,.5);
+font-size:20px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) scale(.5);
+opacity:0;
+}
+20%{
+opacity:1;
+}
+100%{
+transform:translateY(-120px) scale(1.5);
+opacity:0;
+}
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(30px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>I'm Sorry ❤️</h1>
+
+<h2>Dear Sonakshi...</h2>
+
+<p>
+Pata hai mena jo soham se baat kari wo tumhe pasand nahi ayi...
+Aur uske liye <span class="highlight">I'm really sorry.</span>
+</p>
+
+<p>
+Me bhi usse baat nahi karna chahata tha par aarav mujhe roka isliye ghum raha tha...
+Mistake ho gayi,
+lekin trust me,
+kabhi bhi ab aisi mistake fir nhi hogi promise krta hu
+</p>
+
+<p>
+Bas ek chance de do...
+Agali baar nahi karunga aisa,
+but <span class="highlight">I Am Sorry.</span>
+</p>
+
+<p>
+No ego... No attitude...
+Bas dil se bol raha hu...
+<span class="highlight">Sorry Yaar ❤️🥺</span>
+</p>
+
+<button onclick="showMessage()">Tap Here ❤️</button>
+
+<div id="extra">
+🥹 Thank You itna read karne ke liye.<br><br>
+bas yahi bolna chahata hu ki tu mere liye sabse jyada important hai. I Love You the Most<br>
+Aur agar maaf kar sako... to that's the biggest gift for me. ❤️
+</div>
+
+</div>
+
+<script>
+function showMessage(){
+document.getElementById("extra").style.display="block";
+}
+
+for(let i=0;i<35;i++){
+let h=document.createElement("div");
+h.className="heart";
+h.innerHTML="❤";
+h.style.left=Math.random()*100+"vw";
+h.style.animationDuration=(5+Math.random()*6)+"s";
+h.style.fontSize=(15+Math.random()*20)+"px";
+document.body.appendChild(h);
+}
+</script>
+
+</body>
+<!-- ===== Background Music ===== -->
+<audio id="bgMusic" autoplay loop>
+    <source src="sorry.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+
+</html>
+```
